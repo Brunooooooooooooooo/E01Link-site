@@ -5,7 +5,7 @@
 
 E01Link 让搭载 **E01 车机**的吉利、领克等车型使用华为 **HiCar**：把手机的画面投到车机屏幕上，支持**无线**和**有线**两种连接方式。
 
-![E01Link 主页](assets/home.png)
+![E01Link 主页](assets/home.jpg)
 
 - **最新正式版**：0.4.2（2026 年 12 月 17 日）
 - **项目主页**：[官网](https://brunooooooooooooooo.github.io/E01Link-site/) · [代码仓库](https://github.com/Brunooooooooooooooo/OpenHC-E01)
