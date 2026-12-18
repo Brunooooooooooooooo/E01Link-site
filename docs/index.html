@@ -5,8 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>E01Link 文档</title>
   <meta name="description" content="E01Link 使用文档：安装、无线与有线 HiCar、自动连接、常见问题、项目进度。">
-  <link rel="icon" href="https://brunooooooooooooooo.github.io/E01Link-site/assets/e01link-icon.png">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+  <link rel="icon" href="../assets/e01link-icon.png">
+  <!-- 2026-12-18：样式和脚本放在本站（docs/docsify/），不从外部 CDN 加载——国内访问外部 CDN 很慢。 -->
+  <link rel="stylesheet" href="docsify/vue.css">
   <style>
     .markdown-section h1 { margin-top: 0; }
     .tip { border-left-color: #2e7d32; }
@@ -32,8 +33,7 @@
       notFoundPage: true
     }
   </script>
-  <script src="https://cdn.jsdelivr.net/npm/docsify@4/lib/docsify.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/docsify@4/lib/plugins/search.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/prismjs@1/components/prism-bash.min.js"></script>
+  <script src="docsify/docsify.min.js"></script>
+  <script src="docsify/search.min.js"></script>
 </body>
 </html>
