@@ -404,7 +404,6 @@ footer{border-top:1px solid var(--line);padding:44px 0 60px;margin-top:20px}
       <a href="#shots">实拍</a>
       <a href="#issues">已知问题</a>
       <a href="#compat">兼容性</a>
-      <a href="#notes">测试须知</a>
       <a href="#install">安装</a>
       <a href="#faq">FAQ</a>
       <a href="docs/">文档</a>
@@ -669,7 +668,7 @@ footer{border-top:1px solid var(--line);padding:44px 0 60px;margin-top:20px}
       </div>
       <div class="notice reveal">
         <svg><use href="#i-shield"/></svg>
-        <div><strong>关于 USB 数据口</strong><p>E01 车机 USB 数据接口有电流限制，有线连接必须使用带供电的线缆或经程序恢复；<b style="color:var(--green)">无线连接不受上面数据线限制的影响，可以直接使用</b>。三种线材方案详见 <a href="#notes" style="color:var(--cyan)">测试须知 →</a></p></div>
+        <div><strong>关于 USB 数据口</strong><p>E01 车机 USB 数据接口有电流限制，有线连接必须使用带供电的线缆或经程序恢复；<b style="color:var(--green)">无线连接不受上面数据线限制的影响，可以直接使用</b>。三种线材方案详见 <a href="docs/#/guide/wired" style="color:var(--cyan)">使用文档 →</a></p></div>
       </div>
     </div>
   </section>
@@ -678,35 +677,6 @@ footer{border-top:1px solid var(--line);padding:44px 0 60px;margin-top:20px}
   <!-- NOTES -->
   <section id="notes">
     <div class="wrap">
-      <div class="sec-head reveal">
-        <div class="eyebrow">Before you install</div>
-        <h2>测试须知</h2>
-        <p class="lead">使用前请看完。有线连接对数据线有要求，无线连接不受此限制；数据线的详细说明见<a href="docs/#/guide/wired" style="color:var(--cyan)">使用文档</a>。</p>
-      </div>
-      <div class="notes-grid">
-        <div class="card note-card reveal">
-          <h3>USB 数据口供电</h3>
-          <div class="sub">为什么一根线就能让有线连接直接失效</div>
-          <p style="color:var(--muted);font-size:13.5px;margin:0 0 14px">E01 车机 USB 数据接口有电流限制，已知 <span class="spec-inline">吉利 ICON 5V 0.5A</span>、<span class="spec-inline">星瑞 5V 0.94A</span>。标准 USB 线直插手机时手机端只显示充电，无法发起有效 USB 数据连接；普通带供电线缆若供电端与车机端 V+ / V- 互通，会触发屏幕弹窗「检测到 USB 过流，请更换 USB 设备」，随后接口只保留供电、数据传输被限制。</p>
-          <ol class="opts">
-            <li><b>使用特殊 Y 型线缆</b>：供电端与数据端电源分开，各大电商平台有售，作者声明与本人无利益关系。</li>
-            <li><b>自己改造普通带供电 USB 线</b>：断掉数据端的 V+ 和屏蔽层；对动手能力要求较高，且有一定风险。</li>
-            <li><b>用程序恢复 USB 接口数据</b>：项目内置恢复功能，普通带供电线缆经程序恢复也可正常连接有线 HiCar，作者实测可稳定恢复；涉及车机部分软件改动，请自行斟酌。</li>
-          </ol>
-          <div class="wireless-note"><svg><use href="#i-wifi"/></svg><p><b>无线连接不受上面数据线限制的影响，可以直接使用。</b></p></div>
-        </div>
-        <div class="card note-card reveal">
-          <h3>无线连接</h3>
-          <div class="sub">无线自 0.3 版起提供</div>
-          <ul class="checklist">
-            <li>无线连接<b>不受数据线限流影响</b>，可以直接使用</li>
-            <li>点「开始」后车机自动切换蓝牙并连接已配对手机，也可<b>扫二维码</b>连接</li>
-            <li>「自动连接」：<b>可选手动、半自动、全自动、静默</b>，后三种不用每次点「开始」</li>
-            <li>安装、连接和自动连接的详细步骤见<a href="docs/" style="color:var(--cyan)">使用文档</a></li>
-          </ul>
-          <div style="margin-top:20px"><a class="btn btn-ghost btn-sm" href="https://qm.qq.com/q/ASb2H2qMjQ" target="_blank" rel="noopener noreferrer">进入内测群 <svg><use href="#i-arrow"/></svg></a></div>
-        </div>
-      </div>
       <div class="notice reveal">
         <svg><use href="#i-alert"/></svg>
         <div><strong>风险声明</strong><p>本项目会借助车机的厂商预留通道改动车机软件：开关热点、USB 口供电开关、蓝牙相关组件等，可能造成蓝牙短暂中断、车机设置被改动，极端情况下可能需要重启车机才能恢复。是否使用请自行斟酌；建议只在了解上述影响、并接受可能后果的情况下安装，由此造成的任何损失本项目不承担责任。</p></div>
@@ -764,7 +734,7 @@ footer{border-top:1px solid var(--line);padding:44px 0 60px;margin-top:20px}
         <div class="dl-meta">
           <span><svg><use href="#i-link"/></svg><code>pan.quark.cn/s/7a8a4a3ab028</code></span>
           <span><svg><use href="#i-shield"/></svg>请仅从本项目页面给出的渠道获取安装包</span>
-          <span><svg><use href="#i-alert"/></svg>使用前请务必查看 <a href="#notes" style="color:var(--cyan)">测试须知</a></span>
+          <span><svg><use href="#i-alert"/></svg>使用前请务必查看 <a href="docs/#/project/risk" style="color:var(--cyan)">风险声明</a></span>
         </div>
       </div>
     </div>
