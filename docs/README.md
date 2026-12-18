@@ -7,7 +7,7 @@ E01Link 让搭载 **E01 车机**的吉利、领克等车型使用华为 **HiCar*
 
 ![E01Link 主页](assets/home.jpg)
 
-- **最新正式版**：0.4.2（2026 年 12 月 17 日）
+- **最新正式版**：0.4.21（2026 年 12 月 18 日）
 - **项目主页**：[官网](https://e01link.top/) · [代码仓库](https://github.com/Brunooooooooooooooo/OpenHC-E01)
 - **下载**：[夸克网盘下载](https://pan.quark.cn/s/7a8a4a3ab028)
 
