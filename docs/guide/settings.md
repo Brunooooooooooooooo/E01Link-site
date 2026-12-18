@@ -6,7 +6,7 @@
 
 ## 画面
 
-![设置页的「画面」分类](../assets/settings-display.png)
+![设置页的「画面」分类](../assets/settings-display.jpg)
 
 | 设置项 | 作用 |
 |---|---|
@@ -18,7 +18,7 @@
 
 ## 连接
 
-![设置页的「连接」分类](../assets/settings-connection.png)
+![设置页的「连接」分类](../assets/settings-connection.jpg)
 
 | 设置项 | 作用 |
 |---|---|
@@ -27,7 +27,7 @@
 
 ## 声音
 
-![设置页的「声音」分类](../assets/settings-sound.png)
+![设置页的「声音」分类](../assets/settings-sound.jpg)
 
 | 设置项 | 作用 |
 |---|---|
@@ -40,9 +40,9 @@
 
 每一路声音放到车机的哪个声道，可以在这里选定，然后点「试听」听一下效果。
 
-![声道测试页](../assets/channel-test.png)
+![声道测试页](../assets/channel-test.jpg)
 
-![声道测试页（下半部分）](../assets/channel-test-bottom.png)
+![声道测试页（下半部分）](../assets/channel-test-bottom.jpg)
 
 | 项目 | 作用 |
 |---|---|
@@ -63,7 +63,7 @@
 
 ## 关于软件
 
-![设置页的「关于软件」](../assets/about.png)
+![设置页的「关于软件」](../assets/about.jpg)
 
 显示版本号、开发人员、官方网站、代码仓库地址，以及隐私说明。右上角的 **支持这个项目** 可以查看支持本项目的方式，详见[参与测试](../project/contribute.md)。
 
