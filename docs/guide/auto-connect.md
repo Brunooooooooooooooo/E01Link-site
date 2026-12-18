@@ -2,7 +2,7 @@
 
 在 **设置** → **连接** → **自动连接** 里选择。它决定了应用什么时候开始连接，以及车机蓝牙什么时候还原。
 
-![设置页的「连接」分类](../assets/settings-connection.png)
+![设置页的「连接」分类](../assets/settings-connection.jpg)
 
 | 状态 | 什么时候开始连接 | 适合谁 |
 |---|---|---|
@@ -25,7 +25,7 @@
 
 由于车机性能有限，自动开启需要的时间视不同情况而定。
 
-![选择全自动时的确认窗口](../assets/confirm-full-auto.png)
+![选择全自动时的确认窗口](../assets/confirm-full-auto.jpg)
 
 ## 静默
 
