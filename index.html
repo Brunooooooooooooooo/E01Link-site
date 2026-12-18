@@ -425,10 +425,11 @@ footer{border-top:1px solid var(--line);padding:44px 0 60px;margin-top:20px}
         <div class="hero-actions">
           <a class="btn btn-primary" href="https://pan.quark.cn/s/7a8a4a3ab028" target="_blank" rel="noopener noreferrer"><svg><use href="#i-download"/></svg>下载安装包</a>
           <a class="btn btn-ghost" href="https://github.com/Brunooooooooooooooo/OpenHC-E01" target="_blank" rel="noopener noreferrer"><svg><use href="#i-github"/></svg>查看源码<svg><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-ghost" href="docs/">不会安装使用？</a>
         </div>
         <div class="hero-tags">
           <span class="tag"><span class="dot"></span>Android 5.1 / API 22</span>
-          <span class="tag"><span class="dot"></span>ECARX E01 · FS11</span>
+          <span class="tag"><span class="dot"></span>ECARX E01</span>
           <span class="tag"><span class="dot"></span>有线 + 无线 HiCar</span>
           <span class="tag"><span class="dot"></span>GPL-3.0</span>
         </div>
@@ -480,7 +481,7 @@ footer{border-top:1px solid var(--line);padding:44px 0 60px;margin-top:20px}
     <div class="wrap">
       <div class="stats reveal">
         <div class="stat"><div class="k">Android <span>5.1</span></div><div class="v">API 22 · GKUI 19</div></div>
-        <div class="stat"><div class="k">MT<span>6735</span></div><div class="v">ECARX E01 / FS11</div></div>
+        <div class="stat"><div class="k">MT<span>6735</span></div><div class="v">ECARX E01</div></div>
         <div class="stat"><div class="k">0.3 <span>版起</span></div><div class="v">无线 HiCar</div></div>
         <div class="stat"><div class="k">2 <span>台车</span></div><div class="v">ICON 2020 · 领克 06 实测</div></div>
         <div class="stat"><div class="k">7 <span>项</span></div><div class="v">已知问题</div></div>
@@ -519,7 +520,7 @@ footer{border-top:1px solid var(--line);padding:44px 0 60px;margin-top:20px}
 <span class="k">型号</span>   : <span class="v">alps / E01</span>
 <span class="k">固件</span>   : <span class="v">SW0SX120418H5066.00010</span>
 <span class="k">内核</span>   : <span class="v">3.10.65+</span>
-<span class="k">车机</span>   : <span class="v">ECARX E01 / FS11</span>
+<span class="k">车机</span>   : <span class="v">ECARX E01</span>
 <span class="k">系统</span>   : <span class="v">GKUI 19</span>
 <span class="k">芯片</span>   : <span class="v">MediaTek MT6735</span></pre>
         </div>
@@ -623,18 +624,21 @@ footer{border-top:1px solid var(--line);padding:44px 0 60px;margin-top:20px}
       <div class="sec-head reveal">
         <div class="eyebrow">Known issues</div>
         <h2>已知问题</h2>
-        <p class="lead">这里只列最常遇到的 4 条。完整的已知问题和处理办法见<a href="docs/#/faq/known-issues" style="color:var(--cyan)">使用文档</a>。</p>
+        <p class="lead">目前的 7 条已知问题如下，处理办法见<a href="docs/#/faq/known-issues" style="color:var(--cyan)">使用文档</a>。</p>
       </div>
-      <div class="issues-grid">
-        <div class="issues-col reveal">
-          <div class="issue"><span class="n">01</span><p>无线投屏期间，<b>车机自带的蓝牙电话和蓝牙音乐不能使用</b>。退出应用或车机断电重启后恢复。</p></div>
-          <div class="issue"><span class="n">02</span><p>手机上用过语音助手之后，车机可能一直没有声音。可以重新连接一次，或者退出应用再打开试一下。<b>0.3.9 版起</b>应用会尝试自动恢复，效果还在验证中。</p></div>
-          <div class="issue"><span class="n">03</span><p>短时间内反复切换车机蓝牙，之后可能一时切换不成功（提示蓝牙组件起不来）。<b>重启车机</b>后可以恢复。</p></div>
-        </div>
-        <div class="issues-col reveal">
-          <div class="issue"><span class="n">04</span><p>「仪表飞屏」目前有问题，<b>默认关闭，请先不要打开</b>。</p></div>
-        </div>
-      </div>
+          <div class="issues-grid">
+            <div class="issues-col reveal">
+              <div class="issue"><span class="n">01</span><p>无线投屏期间，<b>车机自带的蓝牙电话和蓝牙音乐不能使用</b>。退出应用或车机断电重启后恢复。</p></div>
+              <div class="issue"><span class="n">02</span><p>手机上用过语音助手之后，车机可能一直没有声音。可以重新连接一次，或者退出应用再打开试一下。<b>0.3.9 版起</b>应用会尝试自动恢复，效果还在验证中。</p></div>
+              <div class="issue"><span class="n">03</span><p>停止投屏后马上再连接可能失败，<b>等半分钟左右</b>再试。</p></div>
+              <div class="issue"><span class="n">04</span><p>短时间内反复切换车机蓝牙，之后可能一时切换不成功（提示蓝牙组件起不来）。<b>重启车机</b>后可以恢复。</p></div>
+            </div>
+            <div class="issues-col reveal">
+              <div class="issue"><span class="n">05</span><p>设置里的「连上后把车机蓝牙还给原车」是实验性功能：实测连接后调节音量可能让画面停住，<b>请保持关闭</b>。</p></div>
+              <div class="issue"><span class="n">06</span><p>「仪表飞屏」目前有问题，<b>默认关闭，请先不要打开</b>。</p></div>
+              <div class="issue"><span class="n">07</span><p>本人实测车型为 <b>Geely ICON 2020 款 I9 BSG</b>，其它车型请自行测试。</p></div>
+            </div>
+          </div>
     </div>
   </section>
 
@@ -651,11 +655,11 @@ footer{border-top:1px solid var(--line);padding:44px 0 60px;margin-top:20px}
         <table>
           <tbody>
             <tr><th>参考车型</th><td>2020 吉利 ICON（Geely ICON）</td></tr>
-            <tr><th>车机</th><td>亿咖通 <span class="mono">ECARX E01 / FS11</span></td></tr>
+            <tr><th>车机</th><td>亿咖通 <span class="mono">ECARX E01</span></td></tr>
             <tr><th>系统</th><td>GKUI 19 · <span class="mono">Android 5.1 (API 22)</span></td></tr>
             <tr><th>芯片</th><td>MediaTek <span class="mono">MT6735</span> · 内核 <span class="mono">3.10.65+</span></td></tr>
             <tr><th>测试固件</th><td><span class="mono">SW0SX120418H5066.00010</span> · 型号标识 <span class="mono">alps / E01</span></td></tr>
-            <tr><th>实车确认</th><td>吉利 ICON 2020 款 <span class="mono">I9 BSG</span>（作者实测）；无线另在<b>领克 06</b> 上实测</td></tr>
+            <tr><th>实车确认</th><td>吉利 ICON 2020 款 <span class="mono">I9 BSG</span>（作者实测，有线和无线）；<b>领克 06</b>（无线实测）；<b>星瑞 2021 款</b>（车友实际使用并反馈过问题）；<b>星越</b>（车友测试中并反馈过问题）</td></tr>
             <tr><th>可参与测试</th><td>嘉际、星越、星瑞、博越、博瑞等搭载 E01 的同平台车型</td></tr>
           </tbody>
         </table>
@@ -663,8 +667,8 @@ footer{border-top:1px solid var(--line);padding:44px 0 60px;margin-top:20px}
       <div class="chips reveal">
         <span class="chip ok">✓ 作者实测：ICON 2020 款 I9 BSG</span>
         <span class="chip ok">✓ 无线实测：领克 06</span>
-        <span class="chip test">△ 其它车型请自行测试</span>
-        <span class="chip">嘉际 / 星越 / 星瑞 / 博越 / 博瑞</span>
+        <span class="chip test">△ 车友测试中：星越</span>
+        <span class="chip">嘉际 / 博越 / 博瑞：欢迎测试</span>
       </div>
       <div class="notice reveal">
         <svg><use href="#i-shield"/></svg>
@@ -761,7 +765,7 @@ footer{border-top:1px solid var(--line);padding:44px 0 60px;margin-top:20px}
       </div>
       <div class="card en reveal" style="margin-top:44px">
         <div class="lab">ENGLISH</div>
-        <p>E01Link is an open-source HiCar receiver for the 2020 Geely ICON head unit — ECARX E01 / FS11, GKUI 19, MediaTek MT6735, Android 5.1 (API 22), adapted from OpenHC (GPL-3.0). Wired projection supports split music/navigation audio, phone voice assistant, multi-touch, steering-wheel keys, code-free reconnection and automatic day/night colours. Wireless HiCar is available from v0.3: the head unit switches Bluetooth and connects a paired phone (or via QR code), with a "quick projection" auto-connect option; it is not subject to the USB current limit and has been tested on a Geely ICON 2020 and a Lynk &amp; Co 06. The README also lists 7 known issues and test notes on USB cable requirements. HiCar is a trademark of Huawei Technologies Co., Ltd. Not affiliated with Geely, ECARX or Huawei; provided as-is, use at your own risk.</p>
+        <p>E01Link is an open-source HiCar receiver for the 2020 Geely ICON head unit — ECARX E01, GKUI 19, MediaTek MT6735, Android 5.1 (API 22), adapted from OpenHC (GPL-3.0). Wired projection supports split music/navigation audio, phone voice assistant, multi-touch, steering-wheel keys, code-free reconnection and automatic day/night colours. Wireless HiCar is available from v0.3: the head unit switches Bluetooth and connects a paired phone (or via QR code), with a "quick projection" auto-connect option; it is not subject to the USB current limit and has been tested on a Geely ICON 2020 and a Lynk &amp; Co 06. The README also lists 7 known issues and test notes on USB cable requirements. HiCar is a trademark of Huawei Technologies Co., Ltd. Not affiliated with Geely, ECARX or Huawei; provided as-is, use at your own risk.</p>
       </div>
     </div>
   </section>
