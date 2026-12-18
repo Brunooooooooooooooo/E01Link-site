@@ -1,0 +1,22 @@
+- **一、上手**
+  - [首页](README.md)
+  - [安装与第一次使用](guide/start.md)
+  - [功能介绍](guide/features.md)
+  - [无线连接](guide/wireless.md)
+  - [有线连接](guide/wired.md)
+  - [自动连接的四种状态](guide/auto-connect.md)
+  - [设置项说明](guide/settings.md)
+  - [检查与安装更新](guide/update.md)
+
+- **二、排查**
+  - [常见问题（按现象查）](faq/questions.md)
+  - [已知问题](faq/known-issues.md)
+  - [反馈问题：导出日志到 U 盘](faq/report.md)
+
+- **三、项目**
+  - [目标与范围](project/goal.md)
+  - [进度与版本记录](project/progress.md)
+  - [车型与适配情况](project/cars.md)
+  - [参与测试](project/contribute.md)
+  - [风险声明](project/risk.md)
+  - [致谢、许可与声明](project/credits.md)
