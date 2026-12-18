@@ -4,7 +4,7 @@
 
 ## 第 1 步：下载并安装
 
-1. 到[夸克网盘](https://pan.quark.cn/s/7a8a4a3ab028)下载安装包，或者从[官网](https://brunooooooooooooooo.github.io/E01Link-site/)的下载入口进入。
+1. 到[夸克网盘](https://pan.quark.cn/s/7a8a4a3ab028)下载安装包，或者从[官网](https://e01link.top/)的下载入口进入。
 2. 把安装包放到 U 盘，插到车机上，用车机的文件管理器打开并安装。
 3. 安装完成后，在车机桌面找到 **E01Link** 并打开。
 
