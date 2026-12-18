@@ -659,149 +659,18 @@ footer{border-top:1px solid var(--line);padding:44px 0 60px;margin-top:20px}
             <tr><th>系统</th><td>GKUI 19 · <span class="mono">Android 5.1 (API 22)</span></td></tr>
             <tr><th>芯片</th><td>MediaTek <span class="mono">MT6735</span> · 内核 <span class="mono">3.10.65+</span></td></tr>
             <tr><th>测试固件</th><td><span class="mono">SW0SX120418H5066.00010</span> · 型号标识 <span class="mono">alps / E01</span></td></tr>
-            <tr><th>实车确认</th><td>吉利 ICON 2020 款 <span class="mono">I9 BSG</span>（作者实测，有线和无线）；<b>领克 06</b>（无线实测）；<b>星瑞 2021 款</b>（车友实际使用并反馈过问题）；<b>星越</b>（车友测试中并反馈过问题）</td></tr>
-            <tr><th>可参与测试</th><td>嘉际、星越、星瑞、博越、博瑞等搭载 E01 的同平台车型</td></tr>
+            <tr><th>实车确认</th><td>吉利 ICON 2020 款 <span class="mono">I9 BSG</span>（作者实测，有线和无线）；<b>领克 06</b>（无线实测）；<b>几何APro、几何C、帝豪GS、博瑞</b>（实测无线投屏成功）；<b>星瑞 2021 款、2020 款</b>（车友实际使用并反馈过问题）；<b>星越</b>（车友测试中并反馈过问题）</td></tr>
+            <tr><th>可参与测试</th><td>嘉际、博越等其它搭载 E01 车机的同平台车型，目前还没有足够的测试反馈</td></tr>
           </tbody>
         </table>
       </div>
       <div class="chips reveal">
         <span class="chip ok">✓ 作者实测：ICON 2020 款 I9 BSG</span>
         <span class="chip ok">✓ 无线实测：领克 06</span>
+        <span class="chip ok">✓ 无线投屏成功：几何APro / 几何C / 帝豪GS / 博瑞</span>
+        <span class="chip ok">✓ 车友使用：星瑞 2021 款、2020 款</span>
         <span class="chip test">△ 车友测试中：星越</span>
-        <span class="chip">嘉际 / 博越 / 博瑞：欢迎测试</span>
-      </div>
-      <div class="notice reveal">
-        <svg><use href="#i-shield"/></svg>
-        <div><strong>关于 USB 数据口</strong><p>E01 车机 USB 数据接口有电流限制，有线连接必须使用带供电的线缆或经程序恢复；<b style="color:var(--green)">无线连接不受上面数据线限制的影响，可以直接使用</b>。三种线材方案详见 <a href="docs/#/guide/wired" style="color:var(--cyan)">使用文档 →</a></p></div>
-      </div>
-    </div>
-  </section>
-
-
-  <!-- NOTES -->
-  <section id="notes">
-    <div class="wrap">
-      <div class="notice reveal">
-        <svg><use href="#i-alert"/></svg>
-        <div><strong>风险声明</strong><p>本项目会借助车机的厂商预留通道改动车机软件：开关热点、USB 口供电开关、蓝牙相关组件等，可能造成蓝牙短暂中断、车机设置被改动，极端情况下可能需要重启车机才能恢复。是否使用请自行斟酌；建议只在了解上述影响、并接受可能后果的情况下安装，由此造成的任何损失本项目不承担责任。</p></div>
-      </div>
-      <div class="disclaimer reveal">
-        <strong>声明</strong>
-        <p>HiCar 是华为技术有限公司的商标。本项目与华为、吉利、亿咖通等任何公司无关，未获得它们的授权或认可。按现状提供，使用风险自负。</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- INSTALL -->
-  <section id="install">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <div class="eyebrow">Getting started</div>
-        <h2>五步装好，车辆停稳再操作</h2>
-        <p class="lead">以下是通用流程，具体以网盘内安装包说明与仓库 README 为准。</p>
-      </div>
-      <div class="steps">
-        <div class="step reveal"><h3>获取安装包</h3><p>从下方夸克网盘下载 APK，版本与文件名以网盘内为准。</p></div>
-        <div class="step reveal"><h3>核对固件</h3><p>在车机设置里确认 Android 版本、型号与固件，与上表一致或相近再继续。</p></div>
-        <div class="step reveal"><h3>安装并授权</h3><p>APK 拷到 U 盘，用车机文件管理器安装；允许未知来源，按应用提示授予所需权限。</p></div>
-        <div class="step reveal"><h3>连接手机</h3><p>有线接车机数据口（留意线材供电）；无线点「开始」自动切换蓝牙连已配对手机，也可扫二维码。首次输入连接码，之后免码回连。</p></div>
-        <div class="step reveal"><h3>诊断与反馈</h3><p>在诊断页「检查更新」，或把诊断报告导出到 U 盘回传仓库 Issues，帮助完善车型适配。</p></div>
-      </div>
-      <div class="notice reveal">
-        <svg><use href="#i-alert"/></svg>
-        <div><strong>安装包来源</strong><p>请仅从本页给出的夸克网盘或 GitHub Releases 获取 APK；换用其它来源的安装包前，先确认能否覆盖安装。</p></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- DOWNLOAD -->
-  <section id="download">
-    <div class="wrap">
-      <div class="dl reveal">
-        <div class="dl-icon"><img src="assets/e01link-icon.png" alt="E01Link 图标" onerror="this.remove()"></div>
-        <div class="eyebrow" style="justify-content:center">Download</div>
-        <h2>下载 E01Link</h2>
-        <p>安装包与相关说明存放在夸克网盘。源码、问题上报与版本记录请前往 GitHub 仓库。</p>
-        <!-- 最新版本和更新说明（与安装包里的更新说明一致） -->
-        <p style="margin:6px 0 0;font-size:15px">最新版本 <strong>0.4.2</strong>（2026-12-17）</p>
-        <details style="max-width:640px;margin:14px auto 0;text-align:left;border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:10px 16px;background:rgba(255,255,255,.04)">
-          <summary style="cursor:pointer;font-size:15px">更新说明（相对 0.3.33 的变化）</summary>
-          <ul style="margin:10px 0 4px;padding-left:20px;font-size:14px;line-height:1.7"><li>新增「自动连接」，在设置页「连接」里，有四种可选：</li><li>手动：打开应用后自己点「开始」。</li><li>半自动：打开应用后自动开始连接。</li><li>全自动：车机开机应用自动启动并连接，不用操作。</li><li>静默：车机开机后在后台连接，投屏成功后直接显示投屏画面。</li><li>连接更快：车机蓝牙已切换时直接连接，不再重复切换。</li><li>修复：导航播报时画面卡顿、导航没有声音的问题。</li><li>修复：应用在导航播报时崩溃或自动退出的问题。</li><li>语音助手：回答声音偏小的问题有所改善，用完后音乐和导航能恢复出声。</li><li>设置页新增「软件更新」和「关于软件」，可以在应用内检查和安装更新。</li></ul>
-          <p style="margin:4px 0 0;font-size:12px;opacity:.7">更新说明与安装包内「关于软件 → 软件更新」里显示的一致。</p>
-        </details>
-        <div class="dl-actions">
-          <a class="btn btn-primary" href="https://pan.quark.cn/s/7a8a4a3ab028" target="_blank" rel="noopener noreferrer"><svg><use href="#i-download"/></svg>夸克网盘下载</a>
-          <a class="btn btn-ghost" href="https://github.com/Brunooooooooooooooo/OpenHC-E01/releases" target="_blank" rel="noopener noreferrer"><svg><use href="#i-github"/></svg>GitHub Releases</a>
-          <a class="btn btn-ghost" href="docs/">使用文档</a>
-          <a class="btn btn-ghost" href="https://qm.qq.com/q/ASb2H2qMjQ" target="_blank" rel="noopener noreferrer">进入内测群 <svg><use href="#i-arrow"/></svg></a>
-        </div>
-        <div class="dl-meta">
-          <span><svg><use href="#i-link"/></svg><code>pan.quark.cn/s/7a8a4a3ab028</code></span>
-          <span><svg><use href="#i-shield"/></svg>请仅从本项目页面给出的渠道获取安装包</span>
-          <span><svg><use href="#i-alert"/></svg>使用前请务必查看 <a href="docs/#/project/risk" style="color:var(--cyan)">风险声明</a></span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FAQ + EN -->
-  <section id="faq">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <div class="eyebrow">FAQ &amp; Notes</div>
-        <h2>常见问题与说明</h2><p class="lead">这里只列最常被问到的几条，完整的问题和排查步骤见<a href="docs/#/faq/questions" style="color:var(--cyan)">使用文档</a>。</p></div>
-      <div class="faq-grid reveal">
-        <div>
-          <details open><summary>能把 E01Link 装到手机上吗？手机不支持 HiCar 能用吗？</summary><p>都不能。E01Link 是安装在<b>车机</b>上的软件，不是手机应用；它只负责车机这一端，手机本身还要支持 HiCar。</p></details><details><summary>这是官方产品吗？</summary><p>不是。E01Link 是个人开源项目，基于 OpenHC（GPL-3.0）改造，与吉利汽车、亿咖通 ECARX、华为均无从属或合作关系。HiCar 是华为技术有限公司的商标，按现状提供、风险自负。</p></details>
-          <details><summary>我的车能装吗？</summary><p>先对照上方「测试车机系统信息」。作者实测车型为 Geely ICON 2020 款 I9 BSG，无线另在领克 06 上实测；其它搭载 E01 的同平台车型（嘉际、星越、星瑞、博越、博瑞等）欢迎自行测试并回传诊断报告，固件对不上建议先到仓库 Issues 询问。</p></details>
-          <details><summary>有线和无线怎么选？</summary><p>建议先用<b>无线</b>：点「开始」即可连接，<b style="color:var(--green)">不受 USB 数据口限流影响</b>。有线对数据线有要求，详见<a href="docs/#/guide/wired" style="color:var(--cyan)">使用文档</a>。</p></details>
-          <details><summary>无线投屏时原车蓝牙还能用吗？</summary><p>不能。已知问题第 1 条：无线投屏期间车机自带的蓝牙电话和蓝牙音乐不能使用，退出应用或车机断电重启后恢复。另外「连上后把车机蓝牙还给原车」是实验性功能，请保持关闭。</p></details>
-        </div>
-        <div>
-          <details><summary>连接出问题怎么办？</summary><p>先查<a href="docs/#/faq/questions" style="color:var(--cyan)">使用文档里的常见问题</a>，按现象找到处理办法。仍然解决不了，在应用诊断页点「导出日志到U盘」，把日志反馈给作者。</p></details>
-          <details><summary>项目还在更新吗？</summary><p>在持续更新，最新正式版是 0.4.2。版本变化见<a href="docs/#/project/progress" style="color:var(--cyan)">使用文档</a>。</p></details>
-          <details><summary>源码和许可证？</summary><p>源码在 GitHub 仓库 Brunooooooooooooooo/OpenHC-E01，基于 OpenHC（GPL-3.0）改造。欢迎提交问题与诊断报告。</p></details>
-        </div>
-      </div>
-      <div class="card en reveal" style="margin-top:44px">
-        <div class="lab">ENGLISH</div>
-        <p>E01Link is an open-source HiCar receiver for the 2020 Geely ICON head unit — ECARX E01, GKUI 19, MediaTek MT6735, Android 5.1 (API 22), adapted from OpenHC (GPL-3.0). Wired projection supports split music/navigation audio, phone voice assistant, multi-touch, steering-wheel keys, code-free reconnection and automatic day/night colours. Wireless HiCar is available from v0.3: the head unit switches Bluetooth and connects a paired phone (or via QR code), with a "quick projection" auto-connect option; it is not subject to the USB current limit and has been tested on a Geely ICON 2020 and a Lynk &amp; Co 06. The README also lists 7 known issues and test notes on USB cable requirements. HiCar is a trademark of Huawei Technologies Co., Ltd. Not affiliated with Geely, ECARX or Huawei; provided as-is, use at your own risk.</p>
-      </div>
-    </div>
-  </section>
-
-</main>
-
-<footer>
-  <div class="wrap">
-    <div class="foot">
-      <div>
-        <a class="brand" href="#top"><span class="mark"><img src="assets/e01link-icon.png" alt="E01Link" onerror="this.remove()"><svg><use href="#i-screen"/></svg></span>E01Link</a>
-        <p>E01Link 是面向吉利 ICON 2020 / E01 车机的开源 HiCar 接收端。非官方项目，与吉利、亿咖通 ECARX、华为无关；安装与使用的风险由使用者自行承担。</p>
-      </div>
-      <div class="foot-links">
-        <a href="docs/">使用文档</a>
-        <a href="https://github.com/Brunooooooooooooooo/OpenHC-E01" target="_blank" rel="noopener noreferrer">GitHub 仓库</a>
-        <a href="https://github.com/Brunooooooooooooooo/OpenHC-E01/releases" target="_blank" rel="noopener noreferrer">Releases</a>
-        <a href="https://github.com/Brunooooooooooooooo/OpenHC-E01/issues" target="_blank" rel="noopener noreferrer">Issues</a>
-        <a href="https://pan.quark.cn/s/7a8a4a3ab028" target="_blank" rel="noopener noreferrer">网盘下载</a>
-      </div>
-    </div>
-    <div class="foot-bottom">
-      <span>E01LINK · BASED ON OPENHC · GPL-3.0</span>
-      <span>STATIC SITE · CLOUDFLARE PAGES READY</span>
-    </div>
-  </div>
-</footer>
-
-<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="实车截图大图">
-  <button class="lb-close" id="lbClose" aria-label="关闭">×</button>
-  <img id="lbImg" alt="E01Link 实车截图大图" referrerpolicy="no-referrer">
-  <div class="lb-bar">
-    <button id="lbPrev" aria-label="上一张">←</button>
-    <span id="lbCount">01 / 05</span>
-    <button id="lbNext" aria-label="下一张">→</button>
-  </div>
+        <span class="chip">嘉际 / 博越等：欢迎测试</span>
 </div>
 
 
