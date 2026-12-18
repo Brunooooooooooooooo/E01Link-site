@@ -4,7 +4,7 @@
 
 ## 导出步骤
 
-![诊断页](../assets/diagnostics.png)
+![诊断页](../assets/diagnostics.jpg)
 
 1. 准备一个 U 盘，插到车机的 USB 接口上。
 2. 打开 E01Link，进入 **诊断** 页。
